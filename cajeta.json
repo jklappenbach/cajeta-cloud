@@ -47,7 +47,7 @@
 
     "details": {
         "name":               "dev.cajeta.cloud",
-        "version":            "0.6.0",
+        "version":            "0.6.1",
         "description":        "cajeta-cloud — provider-neutral cloud ports: object store + stream + identity + queue + key-value, in-memory drivers, conformance testkits, capability negotiation",
         "license":            "Apache-2.0",
         "authors":            ["Julian Klappenbach"],
@@ -116,7 +116,7 @@
         // and identity verifies RS256 and ES256 and signs ES256 with it
         // (cajeta-crypto spec §7).
         "dependencies": {
-            "dev.cajeta.crypto": "0.1.0"
+            "dev.cajeta.crypto": "0.2.1"
         },
 
         // 0.3.0, raised from 0.2.0 with the toolchain and for the same
@@ -132,7 +132,7 @@
         // 0.3.5 is the unit release republished for v0.38.0.
         // 0.3.6 is the unit release republished for v0.39.0.
         "dev-dependencies": {
-            "dev.cajeta.unit": "0.3.6"
+            "dev.cajeta.unit": "0.3.7"
         },
 
         "repositories": [
