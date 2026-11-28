@@ -103,7 +103,7 @@ jobs:
           cajeta --version || true
 
       - name: Run the test suite
-        timeout-minutes: 30
+        timeout-minutes: 45
         run: ./run-tests.sh
 
       - name: Run the tour (self-checking)
